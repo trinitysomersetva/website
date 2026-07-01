@@ -1,0 +1,90 @@
+.bricolage-grotesque {
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: auto;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+.salisbury {
+  font-family: "Salisbury", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: auto;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+.sunset-nav{
+    background: linear-gradient(to bottom, #ABC898 0%, #ABC898 12%, #B6DF9A 12%, #B6DF9A 32%, #F1B255 32%, #F1B255 62%, #E7881E 62%, #E7881E 100%);
+    padding-bottom:5px;
+    width:100%;    
+    position:fixed;
+    box-shadow: 0px 0px 30px #be4905b0;
+}
+
+.nav-tab{
+    font-family: "Salisbury", sans-serif;
+    font-weight:bolder;
+    font-size:x-large;
+    color:#041232;
+    -webkit-text-stroke: .5px #FFFFFF;
+    transition:color .3s ease-in-out;
+}
+
+.nav-tab:hover{
+    color:#FFFFFF;
+}
+
+.active-tab, .active-tab:focus{
+    font-family: "Salisbury", sans-serif;
+    font-weight:bolder;
+    font-size:x-large;
+    color:#FFFFFF;
+    -webkit-text-stroke: .5px #FFFFFF;
+    transition:color .3s ease-in-out
+}
+
+.active-tab:hover{
+    color:#6b6b6b;
+}
+
+.nav-hover{
+    transition:padding-bottom .3s ease-in-out;
+}
+
+.nav-hover:hover{
+    padding-bottom:15px;
+}
+
+.hover-tilt{
+    transition:transform .3s cubic-bezier(0.3, .8, 0.3, 2.3);
+    transform-style: preserve-3d;
+}
+
+.hover-tilt:hover{
+    transform:rotateZ(-3deg) scale(1.04);
+}
+
+.beige{
+    background-color: #fff29e;
+    min-height:fit-content;
+    width:100%;
+    height:fit-content;
+    padding:10%;
+}
+
+.white{
+    background-color:#FFFFFF;
+    min-height:fit-content;
+    width:100%;
+    
+    padding:10%;
+}
+
+br.big-ol-br{
+    content:"";
+    display:block;
+    margin-top:500px;
+}
