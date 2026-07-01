@@ -43,7 +43,7 @@
     font-size:x-large;
     color:#FFFFFF;
     -webkit-text-stroke: .5px #FFFFFF;
-    transition:color .3s ease-in-out
+    transition:color .3s ease-in-out;
 }
 
 .active-tab:hover{
@@ -67,24 +67,157 @@
     transform:rotateZ(-3deg) scale(1.04);
 }
 
-.beige{
+@keyframes float-appear{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }to{
+        opacity:1;
+        transform:translateY(0px);
+    }
+}
+
+.float-appear{
+    opacity:0;
+}
+
+.float-appear.is-visible{
+    animation:float-appear 1s ease-out forwards;    
+}
+
+@keyframes bob{
+    0%,100%{
+        transform:translateY(0px);
+    }50%{
+        transform:translateY(-10px);
+    }
+}
+
+.bob{
+    animation:bob 2s ease-in-out none;
+    animation-iteration-count: infinite;
+}
+
+@keyframes quick-float-appear{
+    from{
+        opacity:0;
+        transform:translateY(15px);
+    }to{
+        opacity:1;
+        transform:translateY(0px);
+    }
+}
+
+.quick-float-appear{
+    opacity:0;
+}
+
+.quick-float-appear.is-visible{
+    animation:quick-float-appear .5s ease-out forwards;
+}
+
+@keyframes twiddle{
+    0%{
+        transform:rotateZ(0deg);
+    }
+    15%{
+        transform:rotateZ(-20deg);
+    }
+    30%{
+        transform:rotateZ(20deg);
+    }
+    45%{
+        transform:rotateZ(-10deg);
+    }
+    55%{
+        transform:rotateZ(10deg);
+    }
+    65%{
+        transform:rotateZ(-5deg);
+    }
+    70%{
+        transform:rotateZ(0deg);
+    }
+    100%{
+        transform:rotateZ(0deg);
+    }
+}
+
+.twiddle{
+    animation:twiddle 3s ease-in-out forwards;
+    animation-iteration-count: infinite;
+}
+
+.beige-no-pad{
     background-color: #fff29e;
     min-height:fit-content;
     width:100%;
     height:fit-content;
+}
+
+.beige{
+    background-color: #fff29e;
+    min-height:fit-content;
+    height:fit-content;
+    width:100%;
     padding:10%;
+    padding-top:7%;
+    padding-bottom:7%;
 }
 
 .white{
     background-color:#FFFFFF;
     min-height:fit-content;
+    height:fit-content;
     width:100%;
-    
     padding:10%;
+    padding-top:7%;
+    padding-bottom:7%;
 }
 
-br.big-ol-br{
-    content:"";
-    display:block;
-    margin-top:500px;
+.green{
+    background-color:#D5F9BC;
+    min-height:fit-content;
+    height:fit-content;
+    width:100%;
+    padding:10%;
+    padding-top:7%;
+    padding-bottom:7%; 
+}
+
+.polka-beige{
+    background-color: #fff29e;
+    background-image:radial-gradient(circle, #ff9b282a 40%, transparent 41%), radial-gradient(circle, #ff9b282a 40%, transparent 41%);
+    background-size:600px 600px;
+    background-position:0 0, 300px 300px;
+    min-height:fit-content;
+    width:100%;
+    height:fit-content;
+    padding:10%;
+    padding-top:7%;
+    padding-bottom:7%;
+    position:relative;
+    overflow:hidden;
+}
+
+.waves{
+    /*NOTE: I got this from https://css-tricks.com/how-to-create-wavy-shapes-patterns-in-css/!!
+    Awesome article!*/
+    z-index:0;
+    --size: 70px;
+    --b: 20px;
+    --m: 1;
+    --p: calc(var(--m)*var(--size));
+    --R: calc(var(--size)*sqrt(var(--m)*var(--m) + 1) + var(--b)/2);
+    --_g: #0000 calc(99% - var(--b)),#000 calc(101% - var(--b)) 99%,#0000 101%;
+    mask:
+        radial-gradient(var(--R) at left 50% bottom calc(-1*var(--p)),var(--_g)) 
+        calc(50% - 2*var(--size)) calc(50% - var(--size)/2 - var(--b)/2)/calc(4*var(--size)) calc(var(--size) + var(--b)),
+        radial-gradient(var(--R) at left 50% top    calc(-1*var(--p)),var(--_g)) 
+        50%                       calc(50% + var(--size)/2 + var(--b)/2)/calc(4*var(--size)) calc(var(--size) + var(--b));
+    background: #ff9b282a;
+    transform:translateX(-10px) translateY(67px);
+    height:100%;
+    width:100%;
+    position:absolute;
 }

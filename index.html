@@ -26,15 +26,19 @@
                         <li class="nav-item ms-1 me-1">
                             <a class="nav-link nav-tab text-decoration-none" href="resume-and-setup.html">Resume and Setup</a>
                         </li>
+                        <li class="nav-item ms-1 me-1">
+                            <a class="nav-link nav-tab text-decoration-none" href="contact.html">Contact</a>
+                        </li>
                     </ul>
                 </div>
             </div>
         </nav>
-        <div class="container-fluid beige">
-            <div class="row">
+        <div class="container-fluid beige-no-pad">
+            <div class="waves"></div>
+            <div class="row" style="padding:10%; padding-top:7%; padding-bottom:7%;">
                 <div class="col-sm">
-                    <h1 class="salisbury mb-0" style="font-style: bold; font-size:100px; color:#041232; -webkit-text-stroke: 4px #FFFFFF; filter: drop-shadow(10px 10px 0px #ffffffe5); text-shadow: 5px 5px 0px white;">Hi!</h1>
-                    <p class="ms-4 bricolage-grotesque" style="text-align:center; font-size: x-large; border-radius: 5%; width:100%; color:#041232; text-wrap-mode: wrap; background-color: white; padding:20px; position:relative; z-index: 1; margin-top: -35px;">
+                    <h1 class="salisbury mb-0 twiddle" style="display:inline-block; z-index:1; position:relative; font-style: bold; font-size:100px; color:#041232; -webkit-text-stroke: 4px #FFFFFF; filter: drop-shadow(10px 10px 0px #ffffff);">Hi!</h1>
+                    <p class="ms-4 bricolage-grotesque" style="text-align:center; font-size: x-large; border-radius: 5%; z-index:0; width:100%; color:#041232; text-wrap-mode: wrap; background-color: white; padding:20px; position:relative; margin-top: -35px;">
                         My name's <b>Trinity</b>, and I'm a <b>remote-capable</b> voice actress, game developer, and caffeine addict from <b>Atlanta, Georgia</b>.
                         <br>
                         <br>
@@ -46,15 +50,23 @@
                     </p>
                 </div>
                 <div class="col-sm">
-                    <img src="images/headshot_GREENBG.png" style="border-radius: 10%; outline: solid #E7881E 20px; border: solid #F1B255 15px; outline-offset: 0px; max-width: 397px; min-width:283px; flex-shrink:0;" class="float-end mt-5">
+                    <img src="images/headshot_GREENBG.png" style="border-radius: 10%; outline: solid #E7881E 20px; border: solid #F1B255 15px; outline-offset: 0px; max-width: 397px; min-width:283px; flex-shrink:0; animation-name:float-appear, bob; animation-duration:1s, 4s; animation-iteration-count: 1,infinite; filter: drop-shadow(0px 10px 7px #be49055d); animation-delay:0s,.85s; animation-fill-mode:forwards,none;" class="float-end mt-5">
                 </div>
             </div>
+            
         </div>
         <div class="white"></div>
-        <div class="beige"></div>
-        <div class="beige"></div>
-        
-
+        <div class="beige"><h1 class="quick-float-appear">work</h1></div>
+        <div class="green"></div>
+        <script>
+            const view = new IntersectionObserver((entries)=>{entries.forEach(entry=>{
+                if(entry.isIntersecting){
+                    entry.target.classList.add('is-visible');
+                }
+            });
+            }, {threshold:.1});
+            document.querySelectorAll('.quick-float-appear, .float-appear').forEach(el=>view.observe(el));
+        </script>
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
     </body>
 </html>
